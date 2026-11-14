@@ -1,7 +1,7 @@
 <!--
 **haopp2920/haopp2920** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-# Hi there, I'm haopp2920 👋
-# 你好，我是 haopp2920 👋
+# Hi there, I'm haopp2920 👋 I'm C30521, too
+# 你好，我是 haopp2920 👋 我也是C30521
 
 <p>
   <b>学生 / Student</b> · 正在学习 / Currently learning
