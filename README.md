@@ -1,5 +1,3 @@
-<!--
-**haopp2920/haopp2920** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 # Hi there, I'm haopp2920 👋
 # 你好，我是 haopp2920 👋
 
@@ -11,9 +9,13 @@
 - 🔭 正在做 / Working on: **【例如：一个课程项目 / 个人小工具】**
 - 👯 希望合作 / Open to: 
 - 💬 可以问我 / Ask me about: 
-- 🌍 语言 / Languages: **中文 · English**
+- 🌍 语言 / Languages: **中文 & English**
 - 📫 联系我 / Contact: **fiveapples1228@126.com**
-- ⚡ 有趣的事实 / Fun fact:
+**fourl554@foxmail.com**
+**a111112126@163.com**
+**Selestia4@outlook.com**
+**F5uu@outlook.com**
+**aplrekorrnop@gmail.com**
 
 ---
 
